@@ -4,9 +4,9 @@
   "os_boot_device": "USB",
   "platform": "Q35",
   "result": "success",
-  "run_id": "46031835507",
-  "run_url": "https://github.com/makubacki/patina-qemu/actions/runs/46031835507",
+  "run_id": "46158157863",
+  "run_url": "https://github.com/makubacki/patina-qemu/actions/runs/46158157863",
   "schema_version": 1,
   "target": "RELEASE",
-  "timestamp": "2026-11-27T16:28:53Z"
+  "timestamp": "2026-11-28T15:20:12Z"
 }
