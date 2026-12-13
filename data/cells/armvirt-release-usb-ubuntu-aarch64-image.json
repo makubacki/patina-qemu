@@ -4,9 +4,9 @@
   "os_boot_device": "USB",
   "platform": "ArmVirt",
   "result": "success",
-  "run_id": "49029543550",
-  "run_url": "https://github.com/makubacki/patina-qemu/actions/runs/49029543550",
+  "run_id": "49162879633",
+  "run_url": "https://github.com/makubacki/patina-qemu/actions/runs/49162879633",
   "schema_version": 1,
   "target": "RELEASE",
-  "timestamp": "2026-12-12T21:50:26Z"
+  "timestamp": "2026-12-13T21:15:08Z"
 }
